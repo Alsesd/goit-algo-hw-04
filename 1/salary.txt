@@ -1,0 +1,6 @@
+Alex Korp,3000
+Nikita Borisenko,2000
+Sitarama Raju,1000
+Maria Ivashchenko,2550.50
+Taras Shevchenko,1800.75
+Olena Petrenko,3200.00
