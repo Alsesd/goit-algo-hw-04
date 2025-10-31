@@ -23,6 +23,11 @@ def name_contact(args, contacts):
     else:
         return "Contact not found."
     
+def list_contacts(contacts):
+    if contacts:
+        return '\n'.join(f'{name}: {phone}' for name, phone in contacts.items())
+    else:
+        return "No contacts found."
     
 def main():
     contacts = {}
@@ -40,7 +45,7 @@ def main():
             case "add":
                 print(add_contact(args, contacts))
             case 'all':
-                print(contacts)
+                print(list_contacts(contacts))
             case "change":
                 print(change_contact(args, contacts))
             case "phone":

@@ -2,7 +2,7 @@
 
 
 
-def read_file(file):
+def total_salary(file):
     try:
         with open(file, 'r') as file:
             salaries = file.readlines()
@@ -20,4 +20,4 @@ def read_file(file):
     except Exception as e:
         return f"Помилка при читанні файлу: {str(e)}"
 
-print(read_file('/home/alsesd/VSCode/Python/goit-algo-hw-04/1/salary.txt'))
+print(total_salary('/home/alsesd/VSCode/Python/goit-algo-hw-04/1/salary.txt'))
